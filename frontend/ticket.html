@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel ="stylesheet" href="./css/ticket.css">
+    <title>ticket generated</title>
+</head>
+<body>
+    <div class="container">
+      <div class="headings">
+        <div class="logoBrand">
+          <div class="brandLogo">
+            <img src="./assets/images/logo-mark.svg" alt="" />
+          </div>
+          <div class="brandName">Coding Conf</div>
+        </div>
+        <div class="main-heading">
+          <h1>
+            Congrats,
+            <span id="userNameHeading">Jonatan Krisof!<br /></span> your ticket
+            is ready.
+          </h1>
+          <small class="ticket-email">
+            We've emailed your ticket to<br />
+            <span id="userEmailHeading">jonathan@email.com</span> and will send
+            updates in <br />
+            the run up to the event</small
+          >
+        </div>
+      </div>
+
+      <div class="ticket">
+        <div class="left">
+          <div class="leftBrand">
+            <img src="./assets/images/logo-mark.svg" alt="" />
+            <div class="left-heading">
+              <h2>Coding Conf</h2>
+              <p class="left-p" id="eventDate">Jan 31, 2025 / Austin, TX</p>
+            </div>
+          </div>
+
+          <div class="user">
+            <div class="user-image">
+              <img id="userAvatar" src="./assets/images/image-avatar.jpg" alt="" />
+            </div>
+            <div class="user-info">
+              <h3 id="userName">Jonatan Kristof</h3>
+              <small class="github-name">
+                <span><img src="./assets/images/icon-github.svg" alt="" /></span>
+                <span id="userGithub">@jonatanKristof0101</span>
+              </small>
+            </div>
+          </div>
+        </div>
+
+        <div class="right">
+          <p>#<span id="ticketId"></span></p>
+        </div>
+      </div>
+    </div>
+
+    <script src="js/ticket.js"></script>
+    
+</body>
+</html>

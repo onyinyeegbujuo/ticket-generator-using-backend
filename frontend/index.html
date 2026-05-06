@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel ="stylesheet" href="./css/styles.css">
+    <title>Ticket Generator</title>
+</head>
+<body>
+    <div class="container">
+      <div class="headings">
+        <div class="logoBrand">
+          <div class="brandLogo">
+            <img src="./assets/images/logo-mark.svg" alt="" />
+          </div>
+          <div class="brandName">Coding Conf</div>
+        </div>
+
+        <div class="headWritings">
+          <h1 class="bigWriting">
+            Your Journey to Coding Config 2025 Starts Here!
+          </h1>
+          <p class="smallWritings">
+            Secure your spot at next year's biggest coding conference.
+          </p>
+        </div>
+      </div>
+
+      <main class="formHolder">
+        <form action="">
+          <!-- Avatar -->
+          <div class="avatar spaceBottom">
+            <label for="avatar"
+              >Upload Avatar
+
+              <div class="upload-icon">
+                <input type="file" id="avatar" accept="image/png, image/jpeg" />
+
+                <!-- Preview box -->
+                <div class="iconUploadImage" id="previewContainer">
+                  <img src="./assets/images/icon-upload.svg" alt="" />
+                </div>
+
+                <p class="upload-text">Drag and drop or click to upload</p>
+
+                 <!-- Buttons -->
+                <div class="image-actions hidden" id="imageActions">
+                  <button type="button" id="removeImage">Remove image</button>
+                  <button type="button" id="changeImage">Change image</button>
+                </div>
+              </div>
+            </label>
+
+            <div class="upload-info">
+              <img src="./assets/images/icon-info.svg" alt="" />
+              <span>Upload your photo (JPEG, PNG, max size: 500KB)</span>
+            </div>
+
+            <small class="error" id="avatarError" aria-live="polite"></small
+            ><br />
+          </div>
+
+          <!-- Name -->
+          <div class="name spaceBottom">
+            <label for="name">Full Name</label><br />
+            <input type="text" id="name" placeholder="@yourfullname" required />
+            <small class="error" id="nameError" aria-live="polite"></small>
+          </div>
+
+          <!-- Email -->
+          <div class="email spaceBottom">
+            <label for="name">Email Address</label><br />
+            <input
+              type="email"
+              id="email"
+              placeholder="example@email.com"
+              required
+            />
+            <small class="error" id="emailError" aria-live="polite"></small>
+          </div>
+
+          <!-- GitHub -->
+          <div class="github spaceBottom">
+            <label for="github">GitHub Username</label><br />
+            <input
+              type="text"
+              id="github"
+              placeholder="@yourusername"
+              required
+            />
+            <small class="error" id="githubError" aria-live="polite"></small>
+          </div>
+
+          <button type="submit">Generate Ticket</button>
+        </form>
+      </main>
+    </div>
+
+
+    <script src="js/script.js"></script>
+    
+</body>
+</html>
